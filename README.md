@@ -1,1 +1,5 @@
-# mallemalte05.github.io
+# HueMusic
+
+- [Datenschutzerklärung](datenschutz.html)
+- [Privacy Policy](privacy.html)
+- [HueMusic unterstützen](unterstuetzen.html)
